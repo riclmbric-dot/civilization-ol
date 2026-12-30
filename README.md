@@ -51,7 +51,7 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 - **Ajuste de zoom** para os mapas pequenos.
 
 ### PC
-- **Tela larga 16:9** e tela cheia, sem bordas inventadas nos mapas.
+- **Tela larga 16:9** (ligue com F4) e tela cheia, sem bordas inventadas nos mapas.
 - **Teclado e mouse**: setas ou WASD para andar, com troca de direção sem perder a tecla que já estava pressionada.
 
 ### Android
