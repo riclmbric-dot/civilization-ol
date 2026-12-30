@@ -14,7 +14,7 @@ Na página de [Releases](../../releases/latest):
 | `Civilization.exe` | Windows 10 ou 11, 64 bits. É só baixar e abrir |
 | `Civilization-OL-Android.apk` | Android 8 ou mais novo, aparelhos de 64 bits (arm64) |
 
-**PC:** crie uma pasta para o jogo, coloque o `Civilization.exe` nela e abra. Não precisa instalar nada.
+**PC:** baixe o `Civilization.exe` e abra. Não precisa instalar nada.
 O programa não tem assinatura digital paga, então o Windows pode mostrar um aviso na primeira vez.
 
 **Android:** abra o `.apk` no celular e permita a instalação por fora da Play Store.
