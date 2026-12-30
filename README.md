@@ -49,6 +49,7 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 - **60 fps**: câmera, andar e lutas mais suaves. Já vem ligado e dá para desligar.
 - **Filtro de imagem**: original, nítido ou HD. Já vem em nítido.
 - **Ajuste de zoom** para os mapas pequenos.
+- **Minimapa clicável**: clique ou toque nele para abrir o mapa.
 
 ### PC
 - **Tela larga 16:9** (ligue com F4) e tela cheia, sem bordas inventadas nos mapas.
@@ -69,6 +70,7 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 | Esc ou Backspace | voltar |
 | 0 a 9 | atalhos do jogo |
 | Mouse | esquerdo toca, direito volta, roda rola as listas |
+| Clique no minimapa | abre o mapa |
 | F1 | ajuda |
 | F2 | filtro de imagem |
 | F3 | 60 fps: liga ou desliga |
