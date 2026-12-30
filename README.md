@@ -12,12 +12,18 @@ Na página de [Releases](../../releases/latest):
 | Arquivo | Para |
 |---|---|
 | `Civilization.exe` | Windows 10 ou 11, 64 bits. É só baixar e abrir |
-| `Civilization-OL-Android.apk` | Android 8 ou mais novo, aparelhos de 64 bits (arm64) |
+| `Civilization-OL-Android.apk` | Android 5 ou mais novo, aparelhos ARM de 32 ou 64 bits |
 
 **PC:** baixe o `Civilization.exe` e abra. Não precisa instalar nada.
 O programa não tem assinatura digital paga, então o Windows pode mostrar um aviso na primeira vez.
 
 **Android:** abra o `.apk` no celular e permita a instalação por fora da Play Store.
+
+## 10 fps e 60 fps lado a lado
+
+O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo ritmo de jogo.
+
+<p><img src="imagens/60fps.webp" width="648" alt="O mesmo passeio no jogo original, a 10 fps, e nesta versão, a 60 fps"></p>
 
 ## Imagens
 
