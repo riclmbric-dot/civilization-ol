@@ -1,0 +1,68 @@
+# Civilization OL para PC e Android
+
+Versão não oficial, feita por fã, do **Civilization OL** (创世神曲) em português, para jogar no Windows e no Android
+**sem Java e sem emulador**. O jogo de celular (`.jar`) foi convertido para Rust e conecta no mesmo servidor da comunidade.
+
+**Site oficial do jogo:** https://civilization.devtechnet.org/site/index.html
+
+## Baixar
+
+Na página de [Releases](../../releases/latest):
+
+| Arquivo | Para |
+|---|---|
+| `Civilization-OL-PC.zip` | Windows 10 ou 11, 64 bits |
+| `Civilization-OL-Android.apk` | Android 8 ou mais novo, aparelhos de 64 bits (arm64) |
+
+**PC:** extraia o `.zip` inteiro em uma pasta e abra `Civilization.exe`. Para usar várias contas, abra `Contas.exe`.
+Os programas não têm assinatura digital paga, então o Windows pode mostrar um aviso na primeira vez.
+
+**Android:** abra o `.apk` no celular e permita a instalação por fora da Play Store.
+
+## Melhorias
+
+### PC e Android
+- **60 fps**: câmera, andar e lutas mais suaves. Já vem ligado e dá para desligar.
+- **Filtro de imagem**: original, nítido ou HD. Já vem em nítido.
+- **Ajuste de zoom** para os mapas pequenos.
+- **Resultado da Batalha** fecha sozinho depois de 1,5 segundo.
+
+### PC
+- **Tela larga 16:9** e tela cheia, sem bordas inventadas nos mapas.
+- **Teclado e mouse**: setas ou WASD para andar, com troca de direção sem perder a tecla que já estava pressionada.
+- **Várias contas**: cada uma com o próprio login salvo. Marque as caixinhas e entre em todas de uma vez, já com a Entrada rápida.
+
+### Android
+- **Interface por toque**: botões e menus do próprio jogo respondem ao dedo, e os pequenos ficaram mais fáceis de acertar.
+- **Botões transparentes por cima do jogo**, sem cortar a tela.
+- Funciona **em pé ou deitado**.
+
+## Controles no PC
+
+| Tecla | Função |
+|---|---|
+| Setas ou WASD | andar e navegar |
+| Enter ou Espaço | confirmar, falar, atacar |
+| Q ou Tab | menu |
+| Esc ou Backspace | voltar |
+| 0 a 9 | atalhos do jogo |
+| Mouse | esquerdo toca, direito volta, roda rola as listas |
+| F1 | ajuda |
+| F2 | filtro de imagem |
+| F3 | 60 fps: liga ou desliga |
+| F4 | tela larga 16:9: liga ou desliga |
+| F5 | zoom dos mapas pequenos no 16:9 |
+| F6 | lista de contas, quando aberto pelo `Contas.exe` |
+| F11 ou Alt+Enter | tela cheia |
+
+## Sua conta
+
+Personagem, itens e ouro ficam no servidor do jogo, não neste programa.
+
+No PC, o login lembrado fica **sem criptografia** nas pastas `saves` e `perfis`, como no jogo original.
+**Não envie essas pastas a ninguém.** Para passar o jogo a um amigo, mande o link desta página.
+
+## Aviso
+
+Projeto de fã, sem vínculo com os criadores do jogo nem com o site oficial. O nome, as imagens e o conteúdo do jogo
+pertencem aos seus donos. Problemas desta versão devem ser relatados aqui, na aba *Issues*, e não ao site oficial.
