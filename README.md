@@ -12,14 +12,30 @@ Na página de [Releases](../../releases/latest):
 | Arquivo | Para |
 |---|---|
 | `Civilization.exe` | Windows 10 ou 11, 64 bits. É só baixar e abrir |
-| `Contas.exe` | opcional, no Windows: várias contas ao mesmo tempo |
 | `Civilization-OL-Android.apk` | Android 8 ou mais novo, aparelhos de 64 bits (arm64) |
 
 **PC:** crie uma pasta para o jogo, coloque o `Civilization.exe` nela e abra. Não precisa instalar nada.
-Para usar várias contas, coloque o `Contas.exe` na mesma pasta e abra por ele.
-Os programas não têm assinatura digital paga, então o Windows pode mostrar um aviso na primeira vez.
+O programa não tem assinatura digital paga, então o Windows pode mostrar um aviso na primeira vez.
 
 **Android:** abra o `.apk` no celular e permita a instalação por fora da Play Store.
+
+## Imagens
+
+### PC
+
+<p>
+  <img src="imagens/pc-cidade.png" width="24%" alt="Esperança - Cidade Baixa no PC">
+  <img src="imagens/pc-combate.png" width="24%" alt="Combate no PC">
+  <img src="imagens/pc-caverna.png" width="24%" alt="Terra do Silêncio no PC">
+  <img src="imagens/pc-deserto.png" width="24%" alt="Colina dos Ossos no PC">
+</p>
+
+### Android
+
+<p>
+  <img src="imagens/android-floresta.jpg" width="32%" alt="Costa do Pinhal no Android, com botões de toque">
+  <img src="imagens/android-outono.jpg" width="32%" alt="Colina da Neve no Android, com botões de toque">
+</p>
 
 ## Melhorias
 
@@ -31,7 +47,6 @@ Os programas não têm assinatura digital paga, então o Windows pode mostrar um
 ### PC
 - **Tela larga 16:9** e tela cheia, sem bordas inventadas nos mapas.
 - **Teclado e mouse**: setas ou WASD para andar, com troca de direção sem perder a tecla que já estava pressionada.
-- **Várias contas**: cada uma com o próprio login salvo. Marque as caixinhas e entre em todas de uma vez, já com a Entrada rápida.
 
 ### Android
 - **Interface por toque**: botões e menus do próprio jogo respondem ao dedo, e os pequenos ficaram mais fáceis de acertar.
@@ -53,15 +68,14 @@ Os programas não têm assinatura digital paga, então o Windows pode mostrar um
 | F3 | 60 fps: liga ou desliga |
 | F4 | tela larga 16:9: liga ou desliga |
 | F5 | zoom dos mapas pequenos no 16:9 |
-| F6 | lista de contas, quando aberto pelo `Contas.exe` |
 | F11 ou Alt+Enter | tela cheia |
 
 ## Sua conta
 
 Personagem, itens e ouro ficam no servidor do jogo, não neste programa.
 
-No PC, o login lembrado fica **sem criptografia** nas pastas `saves` e `perfis`, como no jogo original.
-**Não envie essas pastas a ninguém.** Para passar o jogo a um amigo, mande o link desta página.
+No PC, o login lembrado fica **sem criptografia** na pasta `saves`, como no jogo original.
+**Não envie essa pasta a ninguém.** Para passar o jogo a um amigo, mande o link desta página.
 
 ## Aviso
 
