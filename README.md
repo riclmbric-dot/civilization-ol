@@ -11,10 +11,12 @@ Na página de [Releases](../../releases/latest):
 
 | Arquivo | Para |
 |---|---|
-| `Civilization-OL-PC.zip` | Windows 10 ou 11, 64 bits |
+| `Civilization.exe` | Windows 10 ou 11, 64 bits. É só baixar e abrir |
+| `Contas.exe` | opcional, no Windows: várias contas ao mesmo tempo |
 | `Civilization-OL-Android.apk` | Android 8 ou mais novo, aparelhos de 64 bits (arm64) |
 
-**PC:** extraia o `.zip` inteiro em uma pasta e abra `Civilization.exe`. Para usar várias contas, abra `Contas.exe`.
+**PC:** crie uma pasta para o jogo, coloque o `Civilization.exe` nela e abra. Não precisa instalar nada.
+Para usar várias contas, coloque o `Contas.exe` na mesma pasta e abra por ele.
 Os programas não têm assinatura digital paga, então o Windows pode mostrar um aviso na primeira vez.
 
 **Android:** abra o `.apk` no celular e permita a instalação por fora da Play Store.
@@ -25,7 +27,6 @@ Os programas não têm assinatura digital paga, então o Windows pode mostrar um
 - **60 fps**: câmera, andar e lutas mais suaves. Já vem ligado e dá para desligar.
 - **Filtro de imagem**: original, nítido ou HD. Já vem em nítido.
 - **Ajuste de zoom** para os mapas pequenos.
-- **Resultado da Batalha** fecha sozinho depois de 1,5 segundo.
 
 ### PC
 - **Tela larga 16:9** e tela cheia, sem bordas inventadas nos mapas.
