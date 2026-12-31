@@ -57,7 +57,10 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 
 ### Android
 - **Interface por toque**: botões e menus do próprio jogo respondem ao dedo, e os pequenos ficaram mais fáceis de acertar.
-- **Botões transparentes por cima do jogo**, sem cortar a tela.
+- **Botões transparentes por cima do jogo**, sem cortar a tela. Dá para **ocultar todos** na engrenagem e jogar só tocando.
+- **Sem os botões**: toque no chão ou arraste o dedo para andar, e toque num NPC para ir até ele e conversar.
+- **Tela cheia em pé**: mapas, lutas e janelas do jogo ocupam a altura toda, e as listas mostram mais linhas.
+- **Marcas de missão** no minimapa e no mapa, nos lugares por onde você já passou.
 - Funciona **em pé ou deitado**.
 
 ## Controles no PC
