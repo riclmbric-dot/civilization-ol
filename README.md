@@ -50,7 +50,7 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 - **Filtro de imagem**: original, nítido ou HD. Já vem em nítido.
 - **Ajuste de zoom** para os mapas pequenos.
 - **Minimapa clicável**: clique ou toque nele para abrir o mapa.
-- **Marcas de missão** no minimapa e no mapa, nos lugares por onde você já passou.
+- **Marcas de missão** no minimapa e no mapa, nos lugares por onde você já passou: `!` verde (nova), `?` amarelo (pronta para entregar) e `?` cinza (em andamento).
 
 ### PC
 - **Tela larga 16:9** (ligue com F4) e tela cheia, sem bordas inventadas nos mapas.
