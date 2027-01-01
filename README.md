@@ -54,6 +54,7 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 
 ### PC
 - **Tela larga 16:9** (ligue com F4) e tela cheia, sem bordas inventadas nos mapas.
+- **Controle (gamepad)** de Xbox, PlayStation e outros que o Windows reconhece, com botões que você escolhe (F7).
 - **Teclado e mouse**: setas ou WASD para andar, com troca de direção sem perder a tecla que já estava pressionada.
 
 ### Android
@@ -80,12 +81,17 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 | F3 | 60 fps: liga ou desliga |
 | F4 | tela larga 16:9: liga ou desliga |
 | F5 | zoom dos mapas pequenos no 16:9 |
+| F7 | controle (gamepad): escolher os botões |
 | F11 ou Alt+Enter | tela cheia |
 
-## Controle (gamepad) no Android
+## Controle (gamepad)
 
-Conecte o controle por Bluetooth ou cabo e jogue. Para trocar a função de um botão, toque na engrenagem,
-abra **Controle (gamepad)**, escolha a função e aperte o botão. A escolha fica salva. Os botões vêm assim:
+Conecte o controle por Bluetooth ou cabo e jogue. Para trocar a função de um botão:
+
+- **PC:** aperte **F7**, escolha a função e aperte o botão no controle. Com mais de um jogo aberto, só a janela da frente obedece a ele.
+- **Android:** toque na engrenagem, abra **Controle (gamepad)**, escolha a função e aperte o botão.
+
+A escolha fica salva. Os botões vêm assim (no PlayStation, A = X, B = Círculo, X = Quadrado e Y = Triângulo):
 
 | Botão | Função |
 |---|---|
@@ -100,9 +106,9 @@ abra **Controle (gamepad)**, escolha a função e aperte o botão. A escolha fic
 | R2 / RT | ver conversas |
 | Start | menu |
 | Select | abrir o mapa |
-| R3 (apertar o analógico direito) | opções do aplicativo |
+| R3 (apertar o analógico direito) | PC: tela cheia; Android: opções do aplicativo |
 
-Os golpes 2, 4, 5 e 6 vêm sem botão; escolha um na mesma lista. Nos campos de texto, os botões de atalho abrem o teclado do celular.
+Os golpes 2, 4, 5 e 6 vêm sem botão; escolha um na mesma lista. No Android, nos campos de texto, os botões de atalho abrem o teclado do celular.
 Se algum botão do seu controle vier trocado, ajuste ali também.
 
 ## Sua conta
