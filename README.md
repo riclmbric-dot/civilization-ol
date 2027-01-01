@@ -62,6 +62,7 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 - **Sem os botões**: toque no chão ou arraste o dedo para andar, e toque num NPC para ir até ele e conversar.
 - **Tela cheia em pé**: mapas, lutas e janelas do jogo ocupam a altura toda, e as listas mostram mais linhas.
 - Funciona **em pé ou deitado**.
+- **Controle (gamepad)** por Bluetooth ou cabo, com botões que você escolhe.
 
 ## Controles no PC
 
@@ -80,6 +81,29 @@ O jogo original anda a 10 quadros por segundo. Esta versão mostra 60, no mesmo 
 | F4 | tela larga 16:9: liga ou desliga |
 | F5 | zoom dos mapas pequenos no 16:9 |
 | F11 ou Alt+Enter | tela cheia |
+
+## Controle (gamepad) no Android
+
+Conecte o controle por Bluetooth ou cabo e jogue. Para trocar a função de um botão, toque na engrenagem,
+abra **Controle (gamepad)**, escolha a função e aperte o botão. A escolha fica salva. Os botões vêm assim:
+
+| Botão | Função |
+|---|---|
+| Direcional ou analógico esquerdo | andar e navegar |
+| A | OK: confirmar, falar, atacar |
+| B | voltar |
+| X | mochila (na luta, golpe 7) |
+| Y | poções |
+| L1 / LB | jogadores e NPCs (na luta, golpe 1) |
+| R1 / RB | missões (na luta, golpe 3) |
+| L2 / LT | falar no chat |
+| R2 / RT | ver conversas |
+| Start | menu |
+| Select | abrir o mapa |
+| R3 (apertar o analógico direito) | opções do aplicativo |
+
+Os golpes 2, 4, 5 e 6 vêm sem botão; escolha um na mesma lista. Nos campos de texto, os botões de atalho abrem o teclado do celular.
+Se algum botão do seu controle vier trocado, ajuste ali também.
 
 ## Sua conta
 
